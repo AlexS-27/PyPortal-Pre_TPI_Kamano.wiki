@@ -20,7 +20,7 @@
 `├── requirements.txt                # Liste des bibliothèques (Flask, Pygame, etc.)`
 `├── schema.sql                      # Script SQL de création des tables`
 
-├── api/                         
+├── api/                             # API REST pour Pygame`
 │   └── routes.py             
 ├── core/                         
 │   ├──  auth.py               
