@@ -1,4 +1,5 @@
 `PyPortal/`
+
 `├── api/                            # API REST pour Pygame`
 `│   └── routes.py                   # Endpoints (POST score, GET ranking)`
 `├── core/                           # Logique métier et base de données`
