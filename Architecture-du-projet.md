@@ -19,3 +19,23 @@
 `├── pyportal.db                     # Le fichier de base de données SQLite`
 `├── requirements.txt                # Liste des bibliothèques (Flask, Pygame, etc.)`
 `├── schema.sql                      # Script SQL de création des tables`
+
+├── api/                         
+│   └── routes.py             
+├── core/                         
+│   ├──  auth.py               
+│   └── db_manager.py   
+├── docs                      
+└── game/            
+    ├── main.py          
+    └── assets/               
+├── .venv/                         
+├── web/                       
+│   ├── static/           
+│   │   └── style.css
+│   └── templates/      
+├── app.py                    
+├── init_db.py                
+├── pyportal.db               
+├── requirements.txt       
+├── schema.sql               
